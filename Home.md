@@ -1,3 +1,5 @@
+[[На български]]
+
 The primary source of information about FET Free Timetabling Software is: http://lalescu.ro/liviu/fet
 
 Forum: http://lalescu.ro/liviu/fet/forum/
