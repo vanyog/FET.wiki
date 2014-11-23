@@ -1,0 +1,5 @@
+The primary source of information about FET Free Timetabling Software is: http://lalescu.ro/liviu/fet
+
+Forum: http://lalescu.ro/liviu/fet/forum/
+
+The source code of the project is hire just for the purpose of translation in Bulgarian and to suggest some changes in the code (if any).
