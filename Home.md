@@ -1,4 +1,4 @@
-[[На български + Документация - Ръководство за ползване]]
+[[На български + Документация - Ръководство за ползване|На български]]
 
 The primary source of information about FET Free Timetabling Software is: http://lalescu.ro/liviu/fet
 
