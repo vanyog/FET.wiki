@@ -1,6 +1,7 @@
 [[На български + Документация - Ръководство за ползване|На български]]
 
-The primary source of information about FET Free Timetabling Software is: http://lalescu.ro/liviu/fet
+This repository is not maintained by the main developers of FET Free Timetabling Software!
+The primary source of information about FET is: http://lalescu.ro/liviu/fet
 
 Forum: http://lalescu.ro/liviu/fet/forum/<br>
 Snapshots of the current development release: http://lalescu.ro/liviu/fet/download/test/
