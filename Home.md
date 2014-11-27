@@ -6,4 +6,4 @@ The primary source of information about FET is: http://lalescu.ro/liviu/fet
 Forum: http://lalescu.ro/liviu/fet/forum/<br>
 Snapshots of the current development release: http://lalescu.ro/liviu/fet/download/test/
 
-The source code of the project is [here](https://github.com/vanyog/FET) just for the purpose of translation in Bulgarian and to suggest some changes in the code (if any). See [this forum discussion](http://lalescu.ro/liviu/fet/forum/index.php?topic=1815.0).
+The source code of the project is [in dis repository](https://github.com/vanyog/FET) just for the purpose of translation in Bulgarian and to suggest some changes in the code (if any). See [this forum discussion](http://lalescu.ro/liviu/fet/forum/index.php?topic=1815.0).
