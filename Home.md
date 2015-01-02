@@ -1,11 +1,12 @@
 [[На български + Документация - Ръководство за ползване|На български]]
 
-If you want to download **executable files for FET** with translation in Bulgarian and e few small changes go to: **http://vanyog.github.io/FET/**
+If you want to download **executable files for FET Free Timetabling Software** with translation in Bulgarian and e few small changes go to: **http://vanyog.github.io/FET/**
 
 The information here is about the development of this variant of FET software.
 
-This repository is not maintained by the main developers of FET Free Timetabling Software!
-The primary source of information about FET is: http://lalescu.ro/liviu/fet
+This repository is not maintained by the main developers of FET!
+
+**The primary source of information about FET is: http://lalescu.ro/liviu/fet**
 
 Forum: http://lalescu.ro/liviu/fet/forum/<br>
 Snapshots of the current development release: http://lalescu.ro/liviu/fet/download/test/<br>
