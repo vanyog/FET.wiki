@@ -16,4 +16,5 @@ The source code of the project is [in this repository](https://github.com/vanyog
 http://lalescu.ro/liviu/fet/forum/index.php?topic=1815.0<br>
 http://lalescu.ro/liviu/fet/forum/index.php?topic=1819.0<br>
 http://lalescu.ro/liviu/fet/forum/index.php?topic=1830.0<br>
+http://lalescu.ro/liviu/fet/forum/index.php?topic=1842.0<br>
 In this repository the above changes are implemented.
