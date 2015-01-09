@@ -6,8 +6,7 @@ The information here is about the development of this variant of FET software.
 
 This repository is not maintained by the main developers of FET!
 
-**The primary source of information about FET is: http://lalescu.ro/liviu/fet**
-
+**The primary source of information about FET is: http://lalescu.ro/liviu/fet**<br>
 Forum: http://lalescu.ro/liviu/fet/forum/<br>
 Snapshots of the current development release: http://lalescu.ro/liviu/fet/download/test/<br>
 See [[How to extract the source code on Windows]]
